@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MUN.AI 模拟联合国浏览器试玩。自定义立绘、模拟发言、磋商、决议和表决。">
+  <title>MUN.AI · 模拟联合国试玩</title>
+  <link rel="stylesheet" href="./avatars.css">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="MUN.AI 首页">MUN<span>.</span>AI</a>
+    <div><button id="avatar-open" class="button secondary" type="button">个人形象</button><a class="button secondary" href="#mode-select">切换模式</a></div>
+  </header>
+  <main id="home">
+    <section class="intro" aria-labelledby="title">
+      <span class="eyebrow">联合国模拟会议 · 浏览器试玩</span>
+      <h1 id="title">请代表团入席。</h1>
+      <p>选择参赛证，带着自己的立绘进入会场。试玩无需账号，进度保存在当前浏览器。</p>
+      <div class="passes" id="mode-select" role="group" aria-label="选择会议模式">
+        <button class="pass" data-mode="human" type="button" aria-pressed="false"><span class="seal" aria-hidden="true">席</span><span><strong>真人 × 真人</strong><small>本地轮流扮演不同代表</small></span></button>
+        <button class="pass" data-mode="practice" type="button" aria-pressed="true"><span class="seal" aria-hidden="true">辩</span><span><strong>真人 × AI</strong><small>与规则驱动的代表练习</small></span></button>
+        <button class="pass" data-mode="research" type="button" aria-pressed="false"><span class="seal" aria-hidden="true">研</span><span><strong>AI × AI</strong><small>观察规则驱动的发言回合</small></span></button>
+      </div>
+    </section>
+    <section id="chamber" class="chamber" aria-labelledby="agenda">
+      <header class="chamber-head">
+        <div><span class="eyebrow">联合国大会</span><h2 id="agenda">气候适应与公平转型</h2></div>
+        <span class="phase" id="phase">正式辩论</span>
+      </header>
+      <div class="console">
+        <div class="main-column">
+          <section class="stage" aria-label="会议发言舞台">
+            <div class="stage-meta"><span id="stage-label">发言回放</span><span id="counter" aria-label="发言计时">01:30</span></div>
+            <div class="stage-shot" id="stage-shot">
+              <div class="stage-voice">
+                <p class="stage-country" id="stage-country">FRA</p>
+                <h3 id="speaker">法国</h3>
+                <div class="subtitle" id="statement" aria-live="polite"></div>
+              </div>
+              <div class="stage-figure" id="stage-figure"></div>
+            </div>
+            <div class="caption-box" id="caption-box" aria-live="polite" hidden></div>
+            <div class="stage-controls">
+              <div><button class="button secondary" id="previous" type="button">上一段</button><button class="button secondary" id="play" type="button">连续播放</button><button class="button secondary" id="next" type="button">下一段</button></div>
+              <div><button class="button secondary" id="question" type="button">追问</button><button class="button challenge" id="challenge" type="button">反驳</button><button class="button support" id="support" type="button">支持</button></div>
+            </div>
+          </section>
+          <div class="direct-actions">
+            <button class="button primary" id="raise" type="button">举手申请发言</button>
+            <button class="button secondary" id="prepare" type="button">准备发言</button>
+            <button class="button secondary" id="simulate" type="button">模拟下一位代表</button>
+          </div>
+          <form class="packet composer" id="composer" hidden>
+            <div class="packet-head"><h3 id="composer-title">准备发言</h3><button class="button secondary" id="cancel-quote" type="button">关闭</button></div>
+            <p id="quoted" hidden></p>
+            <label>发言内容<textarea id="speech-text" required maxlength="1000" rows="4"></textarea></label>
+            <label id="evidence-field" hidden>引用或依据<input id="evidence" maxlength="200" placeholder="条款、资料名称或相关事实"></label>
+            <button class="button primary" type="submit">提交发言</button>
+          </form>
+          <details class="packet captions-settings">
+            <summary>实时字幕和朗读</summary>
+            <div class="caption-fields">
+              <label>发言语言<select id="spoken"><option value="zh-CN">简体中文</option><option value="ja-JP">日本語</option><option value="en-US">English</option></select></label>
+              <label>字幕语言<select id="target"><option value="zh">简体中文</option><option value="ja">日本語</option><option value="en">English</option></select></label>
+            </div>
+            <div class="button-group">
+              <button class="button secondary" id="microphone" type="button">开启麦克风</button>
+              <button class="button secondary" id="translate" type="button">开启翻译</button>
+              <button class="button secondary" id="speak" type="button">朗读当前发言</button>
+              <button class="button secondary" id="use-dictation" type="button" hidden>转为发言草稿</button>
+            </div>
+            <p class="note">语音识别可能使用浏览器的语音服务。字幕翻译需要浏览器支持所选语言对。</p>
+            <div id="caption-status" role="status"></div>
+          </details>
+          <details class="packet transcript"><summary>发言记录</summary><ol id="transcript"></ol></details>
+        </div>
+        <aside class="workbench" aria-label="侧边会议工具">
+          <section class="delegate" id="delegate-action" data-action="ready">
+            <div class="delegate-figure" id="delegate-figure"></div>
+            <div><span class="eyebrow">我的代表席</span><strong id="delegate-country">法国</strong><small id="action-status" role="status">在席待命</small></div>
+          </section>
+          <nav class="tool-menu" aria-label="会议工具">
+            <button type="button" data-tool="queue" aria-pressed="true">议程</button>
+            <button type="button" data-tool="draft" aria-pressed="false">决议</button>
+            <button type="button" data-tool="offers" aria-pressed="false">谈判</button>
+            <button type="button" data-tool="log" aria-pressed="false">动态</button>
+            <button type="button" data-tool="agent" aria-pressed="false">AI 代表</button>
+          </nav>
+          <section data-panel="queue" class="tool-panel">
+            <label>扮演代表团<select id="delegation"></select></label>
+            <h3>发言队列</h3><ol id="queue"></ol>
+            <div class="button-group">
+              <button class="button secondary" id="grant" type="button">邀请下一位</button>
+              <button class="button secondary" id="pause-clock" type="button" disabled>暂停计时</button>
+              <button class="button primary" id="advance" type="button">进入下一阶段</button>
+            </div>
+          </section>
+          <section data-panel="draft" class="tool-panel" hidden>
+            <label>决议草案<textarea id="draft" rows="7" maxlength="5000"></textarea></label>
+            <button class="button secondary" id="save-draft" type="button">保存草案</button>
+            <h3>表决</h3><p id="vote-note" class="note"></p>
+            <div class="button-group">
+              <button class="button secondary" data-vote="favor" type="button">赞成</button>
+              <button class="button secondary" data-vote="against" type="button">反对</button>
+              <button class="button secondary" data-vote="abstain" type="button">弃权</button>
+            </div>
+            <button class="button primary" id="close-vote" type="button">关闭表决</button>
+          </section>
+          <section data-panel="offers" class="tool-panel" hidden>
+            <form id="offer-form">
+              <label>磋商对象<select id="partner"></select></label>
+              <label>条件提案<textarea id="offer" rows="3" required maxlength="300"></textarea></label>
+              <button class="button secondary" type="submit">记录磋商提案</button>
+            </form>
+            <ul id="offers"></ul>
+          </section>
+          <section data-panel="log" class="tool-panel" hidden><h3>本地会议记录</h3><ol id="log"></ol></section>
+          <section data-panel="agent" class="tool-panel" hidden>
+            <h3>规则驱动的代表</h3><p id="agent-note" class="note"></p><button class="button secondary" id="agent-next" type="button">模拟一段发言</button>
+          </section>
+        </aside>
+      </div>
+    </section>
+    <footer>教育试玩。不同浏览器的会场和记录各自独立。</footer>
+  </main>
+  <dialog id="avatar-dialog" aria-labelledby="avatar-title">
+    <div class="packet-head"><h2 id="avatar-title">个人形象</h2><button class="button secondary" id="avatar-close" type="button">关闭</button></div>
+    <div class="avatar-editor-layout">
+      <div class="avatar-preview" id="avatar-preview"></div>
+      <form id="avatar-form">
+        <div class="avatar-options" id="avatar-options"></div>
+        <button class="button primary" type="submit">保存形象</button>
+      </form>
+    </div>
+  </dialog>
+</body>
+</html>

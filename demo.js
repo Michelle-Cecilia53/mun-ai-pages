@@ -376,6 +376,7 @@ for (const [key, [label, values]] of Object.entries(avatarFields)) {
   const field = document.createElement("label");
   field.textContent = label;
   const select = document.createElement("select");
+  select.setAttribute("aria-label", label);
   for (const [value, description] of Object.entries(values)) select.add(new Option(description, value));
   select.onchange = previewAvatar;
   field.append(select);

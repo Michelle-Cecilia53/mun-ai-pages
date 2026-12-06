@@ -1,7 +1,3 @@
-# MUN.AI GitHub Pages 试玩版
+# MUN.AI public demo
 
-从 main 分支根目录发布。HTML、CSS 和 JavaScript 使用相对路径，无需构建、后端或云端账户。
-
-代表形象、会场记录、草案、磋商与表决保存在当前浏览器。三种模式分别展示本地角色轮换、规则驱动的代表互动和规则回合观察。麦克风、翻译和朗读使用浏览器功能，日语识别与中文字幕可分别在字幕设置中选择。
-
-完整 Next.js 与 FastAPI 版的源码保存在同一作者的 mun-ai-demo 私有仓库。此公开仓库只包含静态试玩源码。
+This static export reuses the MUN.AI frontend. Demo data stays in the browser. Visit https://michelle-cecilia53.github.io/mun-ai-pages/.

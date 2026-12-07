@@ -1,12 +1,12 @@
 2:"$Sreact.fragment"
-3:"/mun-ai-pages/_next/static/chunks/0h4d8g_ea_7kj.js"
+3:"/mun-ai-pages/_next/static/chunks/2xdg342_gsu5p.js"
 4:"/mun-ai-pages/_next/static/chunks/1q8nj8uwhy4xo.js"
 5:"/mun-ai-pages/_next/static/chunks/00pl4-qzegk9v.js"
 6:I[39756,["$3","$4","$5"],"default"]
 7:I[37457,["$3","$4","$5"],"default"]
 c:"$Sreact.suspense"
-d:"/mun-ai-pages/_next/static/chunks/1sc9vgfzh3bzx.js"
-e:"/mun-ai-pages/_next/static/chunks/31szinwy4t_ev.js"
+d:"/mun-ai-pages/_next/static/chunks/00o7066dbm4z_.js"
+e:"/mun-ai-pages/_next/static/chunks/0gytas7_xefqq.js"
 f:"StaticConference"
 10:I[53107,["$3","$4","$5","$d","$e"],"$f"]
 11:I[97367,["$3","$4","$5"],"OutletBoundary"]
@@ -17,9 +17,9 @@ f:"StaticConference"
 9:X
 9:C
 a:X
-b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$c",null,{"children":["$","$L10",null,{}]}],[["$","script","script-0",{"src":"/mun-ai-pages/_next/static/chunks/1sc9vgfzh3bzx.js","async":true}],["$","script","script-1",{"src":"/mun-ai-pages/_next/static/chunks/31szinwy4t_ev.js","async":true}]],["$","$L11",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$a"}}]]
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$c",null,{"children":["$","$L10",null,{}]}],[["$","script","script-0",{"src":"/mun-ai-pages/_next/static/chunks/00o7066dbm4z_.js","async":true}],["$","script","script-1",{"src":"/mun-ai-pages/_next/static/chunks/0gytas7_xefqq.js","async":true}]],["$","$L11",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$a"}}]]
 1:[["children",{"s":"conference","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
-0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MUN.AI — 世界，就是您的会议室"}],["$","meta","1",{"name":"description","content":"独立的外交教育模拟平台。练习谈判，探索不同视角，理解世界。"}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$a"}},"a":"$@19","u":"$@1a","b":"S5uUdjvzycWwMQynBGKC8"}
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MUN.AI — 世界，就是您的会议室"}],["$","meta","1",{"name":"description","content":"独立的外交教育模拟平台。练习谈判，探索不同视角，理解世界。"}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$a"}},"a":"$@19","u":"$@1a","b":"ymt8M2x_fDEf31FsyAvvG"}
 12:null
 1a:true
 a:300

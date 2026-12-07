@@ -1,5 +1,5 @@
 2:"$Sreact.fragment"
-3:"/mun-ai-pages/_next/static/chunks/0h4d8g_ea_7kj.js"
+3:"/mun-ai-pages/_next/static/chunks/2xdg342_gsu5p.js"
 4:"/mun-ai-pages/_next/static/chunks/1q8nj8uwhy4xo.js"
 5:"/mun-ai-pages/_next/static/chunks/00pl4-qzegk9v.js"
 6:I[39756,["$3","$4","$5"],"default"]
@@ -17,7 +17,7 @@ f:"$Sreact.suspense"
 a:X
 b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"loading-state","children":["$","$Ld",null,{"href":"/dashboard","children":"公开演示无需注册，直接进入"}]}],[["$","script","script-0",{"src":"/mun-ai-pages/_next/static/chunks/0ystcvp3b5us1.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$a"}}]]
 1:[["children",{"s":"register","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
-0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MUN.AI — 世界，就是您的会议室"}],["$","meta","1",{"name":"description","content":"独立的外交教育模拟平台。练习谈判，探索不同视角，理解世界。"}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$a"}},"a":"$@17","u":"$@18","b":"S5uUdjvzycWwMQynBGKC8"}
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MUN.AI — 世界，就是您的会议室"}],["$","meta","1",{"name":"description","content":"独立的外交教育模拟平台。练习谈判，探索不同视角，理解世界。"}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$a"}},"a":"$@17","u":"$@18","b":"ymt8M2x_fDEf31FsyAvvG"}
 10:null
 18:true
 a:300

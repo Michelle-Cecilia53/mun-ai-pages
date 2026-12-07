@@ -1,4 +1,4 @@
-:HL["/mun-ai-pages/_next/static/chunks/0jgiayxtui0gi.css","style"]
+:HL["/mun-ai-pages/_next/static/chunks/19paucz5_6iun.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"forgot-password","h":64,"c":"$Q2"}]]
-0:{"b":"S5uUdjvzycWwMQynBGKC8","t":{"t":{"s":"","h":20,"c":"$Q1"}}}
+0:{"b":"ymt8M2x_fDEf31FsyAvvG","t":{"t":{"s":"","h":20,"c":"$Q1"}}}

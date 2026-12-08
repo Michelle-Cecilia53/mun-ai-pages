@@ -14,7 +14,7 @@ d:"$Sreact.suspense"
 14:I[97367,["$3","$4","$5","$6"],"$13"]
 10:X
 1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[["$","$L7",null,{"Component":"$9","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@a","$@b"]}}],[["$","script","script-0",{"src":"/mun-ai-pages/latest/_next/static/chunks/3thzm4xjg4p2b.js","async":true}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$10"}}]]
-0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"模联云智"}],["$","meta","1",{"name":"description","content":"独立的外交教育模拟平台。练习谈判，探索不同视角，理解世界。"}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$10"}},"a":"$@16","u":"$@17","b":"Hd90qWAfhzW8l_q-TcrV8"}
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"模联云智"}],["$","meta","1",{"name":"description","content":"独立的外交教育模拟平台。练习谈判，探索不同视角，理解世界。"}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$10"}},"a":"$@16","u":"$@17","b":"hsIHUafRkuXYw_u6zYohm"}
 a:{}
 b:"$1:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 e:null

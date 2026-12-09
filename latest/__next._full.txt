@@ -1,5 +1,5 @@
 1:"/mun-ai-pages/latest/_next/static/chunks/37_o51f2wz270.js"
-2:"/mun-ai-pages/latest/_next/static/chunks/1c1gx4i97li4l.js"
+2:"/mun-ai-pages/latest/_next/static/chunks/2i74ayo3435dg.js"
 3:"/mun-ai-pages/latest/_next/static/chunks/33m7s-rlvhekr.js"
 4:"/mun-ai-pages/latest/_next/static/chunks/38ptmqc5et5gc.js"
 5:"LoadingBoundaryProvider"
@@ -8,7 +8,7 @@
 8:I[5789,["$1","$2","$3","$4","$7"],"default"]
 9:"$Sreact.fragment"
 c:I[47257,["$1","$2","$3","$4"],"ClientPageRoot"]
-d:"/mun-ai-pages/latest/_next/static/chunks/3thzm4xjg4p2b.js"
+d:"/mun-ai-pages/latest/_next/static/chunks/29ldv3p017ye6.js"
 e:I[31713,["$1","$2","$3","$4","$d"],"default"]
 11:I[97367,["$1","$2","$3","$4"],"OutletBoundary"]
 12:"$Sreact.suspense"
@@ -17,10 +17,10 @@ e:I[31713,["$1","$2","$3","$4","$d"],"default"]
 17:"MetadataBoundary"
 18:I[97367,["$1","$2","$3","$4"],"$17"]
 1a:I[68027,["$1","$2","$3","$4"],"default",1]
-:HL["/mun-ai-pages/latest/_next/static/chunks/3kjyd8ccm_2ve.css","style"]
-:HL["/mun-ai-pages/latest/_next/static/chunks/1x2kb4rib0nvy.css","style"]
-b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$9","c",{"children":[["$","$Lc",null,{"Component":"$e","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@f","$@10"]}}],[["$","script","script-0",{"src":"/mun-ai-pages/latest/_next/static/chunks/3thzm4xjg4p2b.js","async":true,"nonce":"$undefined"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":false,"v":null}}]]
-0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":532,"d":{"r":["$","$L6",null,{"loading":[["$","$L8","l",{}],[],[["$","script","script-0",{"src":"/mun-ai-pages/latest/_next/static/chunks/114jkqq0761bw.js","async":true,"nonce":"$undefined"}]]],"children":["$","$9","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/mun-ai-pages/latest/_next/static/chunks/3kjyd8ccm_2ve.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/mun-ai-pages/latest/_next/static/chunks/1x2kb4rib0nvy.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/mun-ai-pages/latest/_next/static/chunks/37_o51f2wz270.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/mun-ai-pages/latest/_next/static/chunks/1c1gx4i97li4l.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/mun-ai-pages/latest/_next/static/chunks/33m7s-rlvhekr.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/mun-ai-pages/latest/_next/static/chunks/38ptmqc5et5gc.js","async":true,"nonce":"$undefined"}]],"$La"]}]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$9","h",{"children":[null,["$","$L15",null,{"children":"$L16"}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":"$L19"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",[["$","link","0",{"rel":"stylesheet","href":"/mun-ai-pages/latest/_next/static/chunks/3kjyd8ccm_2ve.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/mun-ai-pages/latest/_next/static/chunks/1x2kb4rib0nvy.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"hsIHUafRkuXYw_u6zYohm"}
+:HL["/mun-ai-pages/latest/_next/static/chunks/1uz3p77tlmdtn.css","style"]
+:HL["/mun-ai-pages/latest/_next/static/chunks/1ct1pmwjdr_19.css","style"]
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$9","c",{"children":[["$","$Lc",null,{"Component":"$e","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@f","$@10"]}}],[["$","script","script-0",{"src":"/mun-ai-pages/latest/_next/static/chunks/29ldv3p017ye6.js","async":true,"nonce":"$undefined"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":532,"d":{"r":["$","$L6",null,{"loading":[["$","$L8","l",{}],[],[["$","script","script-0",{"src":"/mun-ai-pages/latest/_next/static/chunks/114jkqq0761bw.js","async":true,"nonce":"$undefined"}]]],"children":["$","$9","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/mun-ai-pages/latest/_next/static/chunks/1uz3p77tlmdtn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/mun-ai-pages/latest/_next/static/chunks/1ct1pmwjdr_19.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/mun-ai-pages/latest/_next/static/chunks/37_o51f2wz270.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/mun-ai-pages/latest/_next/static/chunks/2i74ayo3435dg.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/mun-ai-pages/latest/_next/static/chunks/33m7s-rlvhekr.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/mun-ai-pages/latest/_next/static/chunks/38ptmqc5et5gc.js","async":true,"nonce":"$undefined"}]],"$La"]}]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$9","h",{"children":[null,["$","$L15",null,{"children":"$L16"}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":"$L19"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",[["$","link","0",{"rel":"stylesheet","href":"/mun-ai-pages/latest/_next/static/chunks/1uz3p77tlmdtn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/mun-ai-pages/latest/_next/static/chunks/1ct1pmwjdr_19.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"mfLnbV018HNtmQrrZeF3W"}
 f:{}
 10:"$b:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 1b:I[7761,["$1","$2","$3","$4"],"LocaleProvider"]

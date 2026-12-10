@@ -1,5 +1,5 @@
 :HL["/mun-ai-pages/latest/_next/static/chunks/1uz3p77tlmdtn.css","style"]
-:HL["/mun-ai-pages/latest/_next/static/chunks/2g52bc2_h-a3s.css","style"]
+:HL["/mun-ai-pages/latest/_next/static/chunks/2y3fvcykuo0k8.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"register","h":64,"c":"$Q2"}]]
-0:{"b":"lmCrCofgl2d4Ar1Q4rVJJ","t":{"t":{"s":"","h":20,"c":"$Q1"}}}
+0:{"b":"TsKDHZPzNFAsE2hjgZC-c","t":{"t":{"s":"","h":20,"c":"$Q1"}}}
